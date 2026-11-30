@@ -1,0 +1,11 @@
+server:
+  address: 127.0.0.1
+  port: 8888
+
+spring:
+  config:
+    import: optional:file:./data/local.properties
+  datasource:
+    url: ${COURSE_DB_URL:jdbc:mysql://127.0.0.1:3306/test}
+    username: ${COURSE_DB_USERNAME:root}
+    password: ${COURSE_DB_PASSWORD:}

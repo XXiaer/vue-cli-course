@@ -1,0 +1,9 @@
+server:
+  address: ${COURSE_SERVER_ADDRESS:127.0.0.1}
+  port: ${COURSE_SERVER_PORT:8888}
+
+spring:
+  datasource:
+    url: ${COURSE_DB_URL}
+    username: ${COURSE_DB_USERNAME}
+    password: ${COURSE_DB_PASSWORD}
